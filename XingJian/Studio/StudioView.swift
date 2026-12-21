@@ -56,6 +56,11 @@ struct StudioView: View {
                     AgeAlbumView(photo: photo)
                 }
 
+                editEntry("试妆镜", detail: "试妆、换发型、戴耳饰，看看搭在一起的效果。",
+                          icon: "sparkles", id: "studio.makeup") {
+                    MakeupStudioView(photo: photo)
+                }
+
                 PhotoInputView(photo: $photo, loading: $loadingPhoto)
 
                 Picker("改造主题", selection: $theme) {
