@@ -1,0 +1,475 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0153B30AA7A7132EC796F61B /* ImageJob.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0182DEC3DC0642A359208A76 /* ImageJob.swift */; };
+		06F0A47E59C2B122D921782A /* PhotoInputView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C238AF4786C3F09454B0F00 /* PhotoInputView.swift */; };
+		098848061A0EF7FB995C2632 /* APIKeyStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B29AA98B8AAD458D82040CA /* APIKeyStore.swift */; };
+		157566C1162171F253B63444 /* RelationshipQuestions.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA1B82B3648FB7A3A0666D8A /* RelationshipQuestions.swift */; };
+		1C100D4BB11CC44E6E798112 /* QuizBank.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF263E7A292E394FBE23EC7D /* QuizBank.swift */; };
+		6CA311DABAD34393A1575ADC /* HistoricalFigure.swift in Sources */ = {isa = PBXBuildFile; fileRef = 520ADDB8C9604A799C045312 /* HistoricalFigure.swift */; };
+		B57337BCE2DF4769A2FA032A /* HistoricalReport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 788DC1AAB6164579AD961EF6 /* HistoricalReport.swift */; };
+		1F4C7D86CED60BA5F5A27B84 /* PortraitAppearance.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1479B045C62D496D109CE80A /* PortraitAppearance.swift */; };
+		2F3EAD61A6C3A9F14519AF6B /* PortraitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0A7FF4D042A7529EC72FF8D /* PortraitView.swift */; };
+		30FE32491D4AB0D858715335 /* ImageFiles.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DAC113E866F00454969266B /* ImageFiles.swift */; };
+		32A4F83BFF9C30D4668E4E21 /* CameraPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14A16598BAA0423ECE6C760E /* CameraPicker.swift */; };
+		376AFAF3F147867716DAD515 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5683C5AB40DB0A177EE35326 /* Assets.xcassets */; };
+		3A93CBB83D68F756C03563AE /* XingJianApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E7E21E24AD11F7857A75436 /* XingJianApp.swift */; };
+		4D6080D2E6BDFC2BE7ED6244 /* QuizQuestion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C0FC03C8EB515B9243B5D4E /* QuizQuestion.swift */; };
+		4F36E0BCE04E2A21F8750468 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 26E30D9559055C5AB0FC5B32 /* LaunchScreen.storyboard */; };
+		4F9B78AF1F5880EA3C1D3C11 /* QuizResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B5B6BA36F73EA6D810BE7AC /* QuizResult.swift */; };
+		5129687F4CE1081218006F95 /* QuizResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 777B05A3E94EEE90DA47FA63 /* QuizResultView.swift */; };
+		526EC64DB431D400E24FDBFB /* APISettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22988A422C83A9E165FB75E2 /* APISettingsView.swift */; };
+		590EBDA8B2430CCA2FFB7DBE /* PhotoTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = D00797CA4A20FEDC89A8A48B /* PhotoTheme.swift */; };
+		6BC92920730C8C05DA366FB1 /* BirthdayEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 684D3167C151DED61783C6B7 /* BirthdayEditor.swift */; };
+		6F83141B64EB4B638D470834 /* MoneyQuestions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D8C794E95AC974DD12B50F9 /* MoneyQuestions.swift */; };
+		72DEA721008640B44F51424F /* FortuneCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D8601B612EF6494AF9E4D8B /* FortuneCard.swift */; };
+		744FD55877D924FF9E9B9D91 /* DecisionQuestions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A703ADE1A717BE0557A6425 /* DecisionQuestions.swift */; };
+		7E0715CA795B7A2949384C2A /* QuizView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B216ECA29B5D5B0B878B7A7 /* QuizView.swift */; };
+		90559175A2421343CE6CD1AE /* OpenAIImages.swift in Sources */ = {isa = PBXBuildFile; fileRef = 955B0EBC693F39078302AAD5 /* OpenAIImages.swift */; };
+		A26FBC7E62963A7F4687BDD5 /* QuizLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E8B664049F186A548F3685E /* QuizLibraryView.swift */; };
+		C1FAC40E5214C26BB8E9D096 /* Zodiac.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAFD30235472E1D9F20016FC /* Zodiac.swift */; };
+		D0FEA22FEB290B0B825D066E /* StudioView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D90417933F8B1DFBE41BD11A /* StudioView.swift */; };
+		D5F9DF0F9D66D386B5B8F05A /* StarStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AC3BB77D7B3278DEB38E072 /* StarStyle.swift */; };
+		D704844B13BD222811D19D6F /* GeneratedImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE444F6DB5EDA3373B6679B6 /* GeneratedImageView.swift */; };
+		D7E39C67FFE9F9264DB00F9E /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48DDFF44A617F5198FAB05EB /* HomeView.swift */; };
+		D9002D6238ED57C4BD6F537E /* QuizChoices.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E2047BE876C4E52F726280E /* QuizChoices.swift */; };
+		FF932705F6255434DC8C499F /* GalleryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAED428651DDF5C361A05A2F /* GalleryView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0182DEC3DC0642A359208A76 /* ImageJob.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageJob.swift; sourceTree = "<group>"; };
+		0DAC113E866F00454969266B /* ImageFiles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageFiles.swift; sourceTree = "<group>"; };
+		0E8B664049F186A548F3685E /* QuizLibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizLibraryView.swift; sourceTree = "<group>"; };
+		520ADDB8C9604A799C045312 /* HistoricalFigure.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoricalFigure.swift; sourceTree = "<group>"; };
+		788DC1AAB6164579AD961EF6 /* HistoricalReport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoricalReport.swift; sourceTree = "<group>"; };
+		1479B045C62D496D109CE80A /* PortraitAppearance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortraitAppearance.swift; sourceTree = "<group>"; };
+		14A16598BAA0423ECE6C760E /* CameraPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPicker.swift; sourceTree = "<group>"; };
+		1B216ECA29B5D5B0B878B7A7 /* QuizView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizView.swift; sourceTree = "<group>"; };
+		1C0FC03C8EB515B9243B5D4E /* QuizQuestion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizQuestion.swift; sourceTree = "<group>"; };
+		22988A422C83A9E165FB75E2 /* APISettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APISettingsView.swift; sourceTree = "<group>"; };
+		26E30D9559055C5AB0FC5B32 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		3B29AA98B8AAD458D82040CA /* APIKeyStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIKeyStore.swift; sourceTree = "<group>"; };
+		3D8C794E95AC974DD12B50F9 /* MoneyQuestions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoneyQuestions.swift; sourceTree = "<group>"; };
+		48DDFF44A617F5198FAB05EB /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		4E2047BE876C4E52F726280E /* QuizChoices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizChoices.swift; sourceTree = "<group>"; };
+		4E7E21E24AD11F7857A75436 /* XingJianApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XingJianApp.swift; sourceTree = "<group>"; };
+		5683C5AB40DB0A177EE35326 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		5A703ADE1A717BE0557A6425 /* DecisionQuestions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DecisionQuestions.swift; sourceTree = "<group>"; };
+		684D3167C151DED61783C6B7 /* BirthdayEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BirthdayEditor.swift; sourceTree = "<group>"; };
+		6D8601B612EF6494AF9E4D8B /* FortuneCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FortuneCard.swift; sourceTree = "<group>"; };
+		777B05A3E94EEE90DA47FA63 /* QuizResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizResultView.swift; sourceTree = "<group>"; };
+		7B5B6BA36F73EA6D810BE7AC /* QuizResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizResult.swift; sourceTree = "<group>"; };
+		8C238AF4786C3F09454B0F00 /* PhotoInputView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoInputView.swift; sourceTree = "<group>"; };
+		955B0EBC693F39078302AAD5 /* OpenAIImages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenAIImages.swift; sourceTree = "<group>"; };
+		9AC3BB77D7B3278DEB38E072 /* StarStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarStyle.swift; sourceTree = "<group>"; };
+		D00797CA4A20FEDC89A8A48B /* PhotoTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoTheme.swift; sourceTree = "<group>"; };
+		D90417933F8B1DFBE41BD11A /* StudioView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioView.swift; sourceTree = "<group>"; };
+		DA1B82B3648FB7A3A0666D8A /* RelationshipQuestions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RelationshipQuestions.swift; sourceTree = "<group>"; };
+		DAED428651DDF5C361A05A2F /* GalleryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GalleryView.swift; sourceTree = "<group>"; };
+		DF263E7A292E394FBE23EC7D /* QuizBank.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizBank.swift; sourceTree = "<group>"; };
+		F0A7FF4D042A7529EC72FF8D /* PortraitView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortraitView.swift; sourceTree = "<group>"; };
+		FAC8E920254A82B76DE2AF5E /* XingJian.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = XingJian.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FAFD30235472E1D9F20016FC /* Zodiac.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Zodiac.swift; sourceTree = "<group>"; };
+		FE444F6DB5EDA3373B6679B6 /* GeneratedImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeneratedImageView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0E577D9586ACA01B1855B97D /* Studio */ = {
+			isa = PBXGroup;
+			children = (
+				14A16598BAA0423ECE6C760E /* CameraPicker.swift */,
+				8C238AF4786C3F09454B0F00 /* PhotoInputView.swift */,
+				D00797CA4A20FEDC89A8A48B /* PhotoTheme.swift */,
+				F0A7FF4D042A7529EC72FF8D /* PortraitView.swift */,
+				D90417933F8B1DFBE41BD11A /* StudioView.swift */,
+			);
+			path = Studio;
+			sourceTree = "<group>";
+		};
+		132EDD8DCBBB3FE3FD108124 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				684D3167C151DED61783C6B7 /* BirthdayEditor.swift */,
+				6D8601B612EF6494AF9E4D8B /* FortuneCard.swift */,
+				48DDFF44A617F5198FAB05EB /* HomeView.swift */,
+				FAFD30235472E1D9F20016FC /* Zodiac.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		4687E809C01EB740D06FB7FA = {
+			isa = PBXGroup;
+			children = (
+				89CFDA5B03CBA8CE5D8E626E /* XingJian */,
+				E25756DF1CB001C11890CB25 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		866987AD302B3F756C657423 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				26E30D9559055C5AB0FC5B32 /* LaunchScreen.storyboard */,
+				9AC3BB77D7B3278DEB38E072 /* StarStyle.swift */,
+				4E7E21E24AD11F7857A75436 /* XingJianApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		89CFDA5B03CBA8CE5D8E626E /* XingJian */ = {
+			isa = PBXGroup;
+			children = (
+				5683C5AB40DB0A177EE35326 /* Assets.xcassets */,
+				866987AD302B3F756C657423 /* App */,
+				132EDD8DCBBB3FE3FD108124 /* Home */,
+				FA245E15249978B34E63C827 /* Images */,
+				A9C0F4F2AF18EC37718EE15E /* Quiz */,
+				0E577D9586ACA01B1855B97D /* Studio */,
+			);
+			path = XingJian;
+			sourceTree = "<group>";
+		};
+		A9C0F4F2AF18EC37718EE15E /* Quiz */ = {
+			isa = PBXGroup;
+			children = (
+				5A703ADE1A717BE0557A6425 /* DecisionQuestions.swift */,
+				3D8C794E95AC974DD12B50F9 /* MoneyQuestions.swift */,
+				520ADDB8C9604A799C045312 /* HistoricalFigure.swift */,
+				788DC1AAB6164579AD961EF6 /* HistoricalReport.swift */,
+				1479B045C62D496D109CE80A /* PortraitAppearance.swift */,
+				DF263E7A292E394FBE23EC7D /* QuizBank.swift */,
+				4E2047BE876C4E52F726280E /* QuizChoices.swift */,
+				0E8B664049F186A548F3685E /* QuizLibraryView.swift */,
+				1C0FC03C8EB515B9243B5D4E /* QuizQuestion.swift */,
+				7B5B6BA36F73EA6D810BE7AC /* QuizResult.swift */,
+				777B05A3E94EEE90DA47FA63 /* QuizResultView.swift */,
+				1B216ECA29B5D5B0B878B7A7 /* QuizView.swift */,
+				DA1B82B3648FB7A3A0666D8A /* RelationshipQuestions.swift */,
+			);
+			path = Quiz;
+			sourceTree = "<group>";
+		};
+		E25756DF1CB001C11890CB25 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FAC8E920254A82B76DE2AF5E /* XingJian.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FA245E15249978B34E63C827 /* Images */ = {
+			isa = PBXGroup;
+			children = (
+				3B29AA98B8AAD458D82040CA /* APIKeyStore.swift */,
+				22988A422C83A9E165FB75E2 /* APISettingsView.swift */,
+				DAED428651DDF5C361A05A2F /* GalleryView.swift */,
+				FE444F6DB5EDA3373B6679B6 /* GeneratedImageView.swift */,
+				0DAC113E866F00454969266B /* ImageFiles.swift */,
+				0182DEC3DC0642A359208A76 /* ImageJob.swift */,
+				955B0EBC693F39078302AAD5 /* OpenAIImages.swift */,
+			);
+			path = Images;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4E9483ADAF6702DBC1C1F63F /* XingJian */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E19A9E410037EBE56CBF7083 /* Build configuration list for PBXNativeTarget "XingJian" */;
+			buildPhases = (
+				E397312B02F233058458A683 /* Sources */,
+				20CAB92F833529B824A94511 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = XingJian;
+			productName = XingJian;
+			productReference = FAC8E920254A82B76DE2AF5E /* XingJian.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FC4DF75717B3B5CDB5B2C398 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+			};
+			buildConfigurationList = 749657DC6142A29398843FB4 /* Build configuration list for PBXProject "XingJian" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 4687E809C01EB740D06FB7FA;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4E9483ADAF6702DBC1C1F63F /* XingJian */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		20CAB92F833529B824A94511 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				376AFAF3F147867716DAD515 /* Assets.xcassets in Resources */,
+				4F36E0BCE04E2A21F8750468 /* LaunchScreen.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E397312B02F233058458A683 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				098848061A0EF7FB995C2632 /* APIKeyStore.swift in Sources */,
+				526EC64DB431D400E24FDBFB /* APISettingsView.swift in Sources */,
+				6BC92920730C8C05DA366FB1 /* BirthdayEditor.swift in Sources */,
+				32A4F83BFF9C30D4668E4E21 /* CameraPicker.swift in Sources */,
+				744FD55877D924FF9E9B9D91 /* DecisionQuestions.swift in Sources */,
+				72DEA721008640B44F51424F /* FortuneCard.swift in Sources */,
+				FF932705F6255434DC8C499F /* GalleryView.swift in Sources */,
+				D704844B13BD222811D19D6F /* GeneratedImageView.swift in Sources */,
+				D7E39C67FFE9F9264DB00F9E /* HomeView.swift in Sources */,
+				30FE32491D4AB0D858715335 /* ImageFiles.swift in Sources */,
+				0153B30AA7A7132EC796F61B /* ImageJob.swift in Sources */,
+				6F83141B64EB4B638D470834 /* MoneyQuestions.swift in Sources */,
+				90559175A2421343CE6CD1AE /* OpenAIImages.swift in Sources */,
+				06F0A47E59C2B122D921782A /* PhotoInputView.swift in Sources */,
+				590EBDA8B2430CCA2FFB7DBE /* PhotoTheme.swift in Sources */,
+				6CA311DABAD34393A1575ADC /* HistoricalFigure.swift in Sources */,
+				B57337BCE2DF4769A2FA032A /* HistoricalReport.swift in Sources */,
+				1F4C7D86CED60BA5F5A27B84 /* PortraitAppearance.swift in Sources */,
+				2F3EAD61A6C3A9F14519AF6B /* PortraitView.swift in Sources */,
+				1C100D4BB11CC44E6E798112 /* QuizBank.swift in Sources */,
+				D9002D6238ED57C4BD6F537E /* QuizChoices.swift in Sources */,
+				A26FBC7E62963A7F4687BDD5 /* QuizLibraryView.swift in Sources */,
+				4D6080D2E6BDFC2BE7ED6244 /* QuizQuestion.swift in Sources */,
+				4F9B78AF1F5880EA3C1D3C11 /* QuizResult.swift in Sources */,
+				5129687F4CE1081218006F95 /* QuizResultView.swift in Sources */,
+				7E0715CA795B7A2949384C2A /* QuizView.swift in Sources */,
+				157566C1162171F253B63444 /* RelationshipQuestions.swift in Sources */,
+				D5F9DF0F9D66D386B5B8F05A /* StarStyle.swift in Sources */,
+				D0FEA22FEB290B0B825D066E /* StudioView.swift in Sources */,
+				3A93CBB83D68F756C03563AE /* XingJianApp.swift in Sources */,
+				C1FAC40E5214C26BB8E9D096 /* Zodiac.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1E0057E1602A01AD04CE82A9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		46F8EBFAC8B4877D96845FE1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = N26T4M5BL6;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "星见";
+				INFOPLIST_KEY_NSCameraUsageDescription = "用于拍摄你想改造的参考照片。";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "用于将你选择保存的作品写入相册。";
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.xingjian.personal;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = tic_dev;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		D39A12424B772C5A775B8892 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = N26T4M5BL6;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "星见";
+				INFOPLIST_KEY_NSCameraUsageDescription = "用于拍摄你想改造的参考照片。";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "用于将你选择保存的作品写入相册。";
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.xingjian.personal;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = tic_dev;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		FAA1F09FC5D390B0D99CB707 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		749657DC6142A29398843FB4 /* Build configuration list for PBXProject "XingJian" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FAA1F09FC5D390B0D99CB707 /* Debug */,
+				1E0057E1602A01AD04CE82A9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E19A9E410037EBE56CBF7083 /* Build configuration list for PBXNativeTarget "XingJian" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				46F8EBFAC8B4877D96845FE1 /* Debug */,
+				D39A12424B772C5A775B8892 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = FC4DF75717B3B5CDB5B2C398 /* Project object */;
+}
