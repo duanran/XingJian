@@ -7,6 +7,7 @@ struct StudioView: View {
     @State private var theme = PhotoTheme.anime
     @State private var prompt = ""
     @State private var job = ImageJob()
+    @FocusState private var editingInput: Bool
 
     private var customText: String { prompt.trimmingCharacters(in: .whitespacesAndNewlines) }
 
@@ -28,6 +29,7 @@ struct StudioView: View {
             }
             ImageJobStatus(job: job)
         }
+        .dismissKeyboardOnOutsideTap(whileEditing: editingInput) { editingInput = false }
         .navigationTitle("照片改造")
         .navigationBarTitleDisplayMode(.inline)
         .navigationBarBackButtonHidden(job.running)
@@ -93,6 +95,7 @@ struct StudioView: View {
             .lineLimit(3...7)
             .padding(12)
             .background(.white, in: RoundedRectangle(cornerRadius: 14))
+            .focused($editingInput)
             .accessibilityIdentifier("studio.prompt")
 
             if !textOnly {
@@ -103,6 +106,7 @@ struct StudioView: View {
 
             Button(textOnly ? "生成图片" : "生成改造图") {
                 guard canGenerate else { return }
+                editingInput = false
                 let editPrompt = ["保留参考照片中的主要人物或物件。", theme.prompt, customText]
                     .filter { !$0.isEmpty }.joined(separator: "\n")
                 job.start(

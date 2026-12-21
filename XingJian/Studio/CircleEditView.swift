@@ -35,6 +35,7 @@ struct CircleEditView: View {
             }
             ImageJobStatus(job: job)
         }
+        .dismissKeyboardOnOutsideTap(whileEditing: editingInput) { editingInput = false }
         .navigationTitle("圈一下就改")
         .navigationBarTitleDisplayMode(.inline)
         .navigationBarBackButtonHidden(job.running)

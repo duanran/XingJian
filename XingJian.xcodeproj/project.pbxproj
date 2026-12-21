@@ -38,6 +38,7 @@
 		8B4C2E4221EF4C888178DD17 /* CircleMarkup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5986AB76FE24427D9DE2405C /* CircleMarkup.swift */; };
 		2DBEB3A88194495FB01C88AE /* CircleEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 870DF263E3F0425FB5993309 /* CircleEditView.swift */; };
 		D0FEA22FEB290B0B825D066E /* StudioView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D90417933F8B1DFBE41BD11A /* StudioView.swift */; };
+		7C94C23D18AB4AEABA8491F1 /* OutsideKeyboardDismissal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 378490136C804A2686929BC1 /* OutsideKeyboardDismissal.swift */; };
 		D5F9DF0F9D66D386B5B8F05A /* StarStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AC3BB77D7B3278DEB38E072 /* StarStyle.swift */; };
 		80EE95071B57440F8717037C /* ImageComparisonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 765196BEB3DD4AE0A94C7102 /* ImageComparisonView.swift */; };
 		D704844B13BD222811D19D6F /* GeneratedImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE444F6DB5EDA3373B6679B6 /* GeneratedImageView.swift */; };
@@ -71,6 +72,7 @@
 		7B5B6BA36F73EA6D810BE7AC /* QuizResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizResult.swift; sourceTree = "<group>"; };
 		8C238AF4786C3F09454B0F00 /* PhotoInputView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoInputView.swift; sourceTree = "<group>"; };
 		955B0EBC693F39078302AAD5 /* OpenAIImages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenAIImages.swift; sourceTree = "<group>"; };
+		378490136C804A2686929BC1 /* OutsideKeyboardDismissal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutsideKeyboardDismissal.swift; sourceTree = "<group>"; };
 		9AC3BB77D7B3278DEB38E072 /* StarStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarStyle.swift; sourceTree = "<group>"; };
 		D00797CA4A20FEDC89A8A48B /* PhotoTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoTheme.swift; sourceTree = "<group>"; };
 		91AC5F60818940A9A76A0CA0 /* CircleEditPreset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircleEditPreset.swift; sourceTree = "<group>"; };
@@ -126,6 +128,7 @@
 			isa = PBXGroup;
 			children = (
 				26E30D9559055C5AB0FC5B32 /* LaunchScreen.storyboard */,
+				378490136C804A2686929BC1 /* OutsideKeyboardDismissal.swift */,
 				9AC3BB77D7B3278DEB38E072 /* StarStyle.swift */,
 				4E7E21E24AD11F7857A75436 /* XingJianApp.swift */,
 			);
@@ -278,6 +281,7 @@
 				5129687F4CE1081218006F95 /* QuizResultView.swift in Sources */,
 				7E0715CA795B7A2949384C2A /* QuizView.swift in Sources */,
 				157566C1162171F253B63444 /* RelationshipQuestions.swift in Sources */,
+				7C94C23D18AB4AEABA8491F1 /* OutsideKeyboardDismissal.swift in Sources */,
 				D5F9DF0F9D66D386B5B8F05A /* StarStyle.swift in Sources */,
 				2942FE29763941BDB0DE4FF9 /* CircleEditPreset.swift in Sources */,
 				8B4C2E4221EF4C888178DD17 /* CircleMarkup.swift in Sources */,

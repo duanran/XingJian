@@ -5,6 +5,7 @@ struct APISettingsView: View {
     @State private var input = ""
     @State private var hasKey = false
     @State private var issue: String?
+    @FocusState private var editingInput: Bool
 
     var body: some View {
         NavigationStack {
@@ -13,6 +14,9 @@ struct APISettingsView: View {
                     SecureField("项目 API Key", text: $input)
                         .textInputAutocapitalization(.never)
                         .autocorrectionDisabled()
+                        .focused($editingInput)
+                        .submitLabel(.done)
+                        .onSubmit { editingInput = false }
                         .accessibilityIdentifier("api.key")
                     if hasKey {
                         Label("钥匙串已有密钥", systemImage: "checkmark.circle")
@@ -29,6 +33,7 @@ struct APISettingsView: View {
                     Text("密钥保存在当前设备的钥匙串。生图使用你自己的 OpenAI API 项目并按该项目计费。")
                 }
             }
+            .dismissKeyboardOnOutsideTap(whileEditing: editingInput) { editingInput = false }
             .navigationTitle("图像 API 设置")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
