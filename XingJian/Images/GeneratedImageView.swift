@@ -3,6 +3,7 @@ import SwiftUI
 struct GeneratedImageView: View {
     let data: Data
     var original: Data?
+    var useComparisonSlider = false
     @State private var showingOriginal = false
     @State private var saving = false
     @State private var message: String?
@@ -11,25 +12,11 @@ struct GeneratedImageView: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
-            if original != nil {
-                Picker("对比图片", selection: $showingOriginal) {
-                    Text("生成图").tag(false)
-                    Text("原图").tag(true)
-                }
-                .pickerStyle(.segmented)
-                .accessibilityIdentifier("image.compare")
-            }
-
-            if let image = UIImage(data: displayed) {
-                Image(uiImage: image)
-                    .resizable()
-                    .scaledToFit()
-                    .frame(maxWidth: .infinity)
-                    .clipShape(RoundedRectangle(cornerRadius: 16))
-                    .accessibilityLabel(showingOriginal ? "原图" : "生成图")
-                    .accessibilityIdentifier("image.result")
+            if useComparisonSlider, let original, let before = UIImage(data: original),
+               let after = UIImage(data: data) {
+                ImageComparisonView(original: before, edited: after)
             } else {
-                Text("无法打开图片。")
+                defaultPreview
             }
 
             Button(saving ? "正在保存…" : "保存生成图到相册") {
@@ -57,6 +44,33 @@ struct GeneratedImageView: View {
             Text(message ?? "")
         }
     }
+
+    private var defaultPreview: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            if original != nil {
+                Picker("对比图片", selection: $showingOriginal) {
+                    Text("生成图").tag(false)
+                    Text("原图").tag(true)
+                }
+                .pickerStyle(.segmented)
+                .accessibilityIdentifier("image.compare")
+            }
+
+            if let image = UIImage(data: displayed) {
+                Image(uiImage: image)
+                    .resizable()
+                    .scaledToFit()
+                    .frame(maxWidth: .infinity)
+                    .clipShape(RoundedRectangle(cornerRadius: 16))
+                    .accessibilityLabel(showingOriginal ? "原图" : "生成图")
+                    .accessibilityIdentifier("image.result")
+            } else {
+                Text("无法打开图片。")
+            }
+
+        }
+    }
+
 }
 
 struct ImageJobStatus: View {

@@ -34,8 +34,12 @@
 		90559175A2421343CE6CD1AE /* OpenAIImages.swift in Sources */ = {isa = PBXBuildFile; fileRef = 955B0EBC693F39078302AAD5 /* OpenAIImages.swift */; };
 		A26FBC7E62963A7F4687BDD5 /* QuizLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E8B664049F186A548F3685E /* QuizLibraryView.swift */; };
 		C1FAC40E5214C26BB8E9D096 /* Zodiac.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAFD30235472E1D9F20016FC /* Zodiac.swift */; };
+		2942FE29763941BDB0DE4FF9 /* CircleEditPreset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91AC5F60818940A9A76A0CA0 /* CircleEditPreset.swift */; };
+		8B4C2E4221EF4C888178DD17 /* CircleMarkup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5986AB76FE24427D9DE2405C /* CircleMarkup.swift */; };
+		2DBEB3A88194495FB01C88AE /* CircleEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 870DF263E3F0425FB5993309 /* CircleEditView.swift */; };
 		D0FEA22FEB290B0B825D066E /* StudioView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D90417933F8B1DFBE41BD11A /* StudioView.swift */; };
 		D5F9DF0F9D66D386B5B8F05A /* StarStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AC3BB77D7B3278DEB38E072 /* StarStyle.swift */; };
+		80EE95071B57440F8717037C /* ImageComparisonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 765196BEB3DD4AE0A94C7102 /* ImageComparisonView.swift */; };
 		D704844B13BD222811D19D6F /* GeneratedImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE444F6DB5EDA3373B6679B6 /* GeneratedImageView.swift */; };
 		D7E39C67FFE9F9264DB00F9E /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48DDFF44A617F5198FAB05EB /* HomeView.swift */; };
 		D9002D6238ED57C4BD6F537E /* QuizChoices.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E2047BE876C4E52F726280E /* QuizChoices.swift */; };
@@ -69,6 +73,9 @@
 		955B0EBC693F39078302AAD5 /* OpenAIImages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenAIImages.swift; sourceTree = "<group>"; };
 		9AC3BB77D7B3278DEB38E072 /* StarStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarStyle.swift; sourceTree = "<group>"; };
 		D00797CA4A20FEDC89A8A48B /* PhotoTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoTheme.swift; sourceTree = "<group>"; };
+		91AC5F60818940A9A76A0CA0 /* CircleEditPreset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircleEditPreset.swift; sourceTree = "<group>"; };
+		5986AB76FE24427D9DE2405C /* CircleMarkup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircleMarkup.swift; sourceTree = "<group>"; };
+		870DF263E3F0425FB5993309 /* CircleEditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircleEditView.swift; sourceTree = "<group>"; };
 		D90417933F8B1DFBE41BD11A /* StudioView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioView.swift; sourceTree = "<group>"; };
 		DA1B82B3648FB7A3A0666D8A /* RelationshipQuestions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RelationshipQuestions.swift; sourceTree = "<group>"; };
 		DAED428651DDF5C361A05A2F /* GalleryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GalleryView.swift; sourceTree = "<group>"; };
@@ -76,6 +83,7 @@
 		F0A7FF4D042A7529EC72FF8D /* PortraitView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortraitView.swift; sourceTree = "<group>"; };
 		FAC8E920254A82B76DE2AF5E /* XingJian.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = XingJian.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		FAFD30235472E1D9F20016FC /* Zodiac.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Zodiac.swift; sourceTree = "<group>"; };
+		765196BEB3DD4AE0A94C7102 /* ImageComparisonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageComparisonView.swift; sourceTree = "<group>"; };
 		FE444F6DB5EDA3373B6679B6 /* GeneratedImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeneratedImageView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -87,6 +95,9 @@
 				8C238AF4786C3F09454B0F00 /* PhotoInputView.swift */,
 				D00797CA4A20FEDC89A8A48B /* PhotoTheme.swift */,
 				F0A7FF4D042A7529EC72FF8D /* PortraitView.swift */,
+				91AC5F60818940A9A76A0CA0 /* CircleEditPreset.swift */,
+				5986AB76FE24427D9DE2405C /* CircleMarkup.swift */,
+				870DF263E3F0425FB5993309 /* CircleEditView.swift */,
 				D90417933F8B1DFBE41BD11A /* StudioView.swift */,
 			);
 			path = Studio;
@@ -168,6 +179,7 @@
 				3B29AA98B8AAD458D82040CA /* APIKeyStore.swift */,
 				22988A422C83A9E165FB75E2 /* APISettingsView.swift */,
 				DAED428651DDF5C361A05A2F /* GalleryView.swift */,
+				765196BEB3DD4AE0A94C7102 /* ImageComparisonView.swift */,
 				FE444F6DB5EDA3373B6679B6 /* GeneratedImageView.swift */,
 				0DAC113E866F00454969266B /* ImageFiles.swift */,
 				0182DEC3DC0642A359208A76 /* ImageJob.swift */,
@@ -245,6 +257,7 @@
 				744FD55877D924FF9E9B9D91 /* DecisionQuestions.swift in Sources */,
 				72DEA721008640B44F51424F /* FortuneCard.swift in Sources */,
 				FF932705F6255434DC8C499F /* GalleryView.swift in Sources */,
+				80EE95071B57440F8717037C /* ImageComparisonView.swift in Sources */,
 				D704844B13BD222811D19D6F /* GeneratedImageView.swift in Sources */,
 				D7E39C67FFE9F9264DB00F9E /* HomeView.swift in Sources */,
 				30FE32491D4AB0D858715335 /* ImageFiles.swift in Sources */,
@@ -266,6 +279,9 @@
 				7E0715CA795B7A2949384C2A /* QuizView.swift in Sources */,
 				157566C1162171F253B63444 /* RelationshipQuestions.swift in Sources */,
 				D5F9DF0F9D66D386B5B8F05A /* StarStyle.swift in Sources */,
+				2942FE29763941BDB0DE4FF9 /* CircleEditPreset.swift in Sources */,
+				8B4C2E4221EF4C888178DD17 /* CircleMarkup.swift in Sources */,
+				2DBEB3A88194495FB01C88AE /* CircleEditView.swift in Sources */,
 				D0FEA22FEB290B0B825D066E /* StudioView.swift in Sources */,
 				3A93CBB83D68F756C03563AE /* XingJianApp.swift in Sources */,
 				C1FAC40E5214C26BB8E9D096 /* Zodiac.swift in Sources */,

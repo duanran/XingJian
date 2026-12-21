@@ -10,8 +10,8 @@ struct OpenAIImages {
         self.session = session
     }
 
-    func create(prompt: String, source: Data?, size: String, key: String) async throws -> Data {
-        let request = try request(prompt: prompt, source: source, size: size, key: key)
+    func create(prompt: String, source: Data?, markup: Data? = nil, size: String, key: String) async throws -> Data {
+        let request = try request(prompt: prompt, source: source, markup: markup, size: size, key: key)
         let (data, response) = try await session.data(for: request)
         try Task.checkCancellation()
         guard let response = response as? HTTPURLResponse else { throw ImageError.invalidResponse }
@@ -26,7 +26,8 @@ struct OpenAIImages {
         return image
     }
 
-    func request(prompt: String, source: Data?, size: String, key: String) throws -> URLRequest {
+    func request(prompt: String, source: Data?, markup: Data? = nil, size: String, key: String) throws -> URLRequest {
+        guard markup == nil || source != nil else { throw ImageError.missingMarkupSource }
         let endpoint = source == nil ? "generations" : "edits"
         var request = URLRequest(
             url: URL(string: "https://api.openai.com/v1/images/\(endpoint)")!,
@@ -47,10 +48,17 @@ struct OpenAIImages {
                 let field = "--\(boundary)\r\nContent-Disposition: form-data; name=\"\(name)\"\r\n\r\n\(fields[name, default: ""])\r\n"
                 body.append(Data(field.utf8))
             }
-            let header = "--\(boundary)\r\nContent-Disposition: form-data; name=\"image\"; filename=\"reference.jpg\"\r\nContent-Type: image/jpeg\r\n\r\n"
-            body.append(Data(header.utf8))
-            body.append(source)
-            body.append(Data("\r\n--\(boundary)--\r\n".utf8))
+            func attach(_ data: Data, name: String, filename: String, contentType: String) {
+                let header = "--\(boundary)\r\nContent-Disposition: form-data; name=\"\(name)\"; filename=\"\(filename)\"\r\nContent-Type: \(contentType)\r\n\r\n"
+                body.append(Data(header.utf8))
+                body.append(data)
+                body.append(Data("\r\n".utf8))
+            }
+            attach(source, name: "image", filename: "reference.jpg", contentType: "image/jpeg")
+            if let markup {
+                attach(markup, name: "markup", filename: "annotation.png", contentType: "image/png")
+            }
+            body.append(Data("--\(boundary)--\r\n".utf8))
             request.setValue("multipart/form-data; boundary=\(boundary)", forHTTPHeaderField: "Content-Type")
             request.httpBody = body
         } else {
@@ -66,11 +74,12 @@ struct OpenAIImages {
     }
 
     enum ImageError: LocalizedError {
-        case missingKey, invalidResponse, http(Int)
+        case missingKey, missingMarkupSource, invalidResponse, http(Int)
 
         var errorDescription: String? {
             switch self {
             case .missingKey: "请先在设置中录入 OpenAI 项目 API Key。"
+            case .missingMarkupSource: "上传圈选标注时需要先选择原图。"
             case .invalidResponse: "没有收到可打开的图片，请重试。"
             case .http(401): "OpenAI 未接受这个 API Key，请检查设置。"
             case .http(403): "当前项目或网络无法访问图像服务，请检查模型权限与网络。"

@@ -5,13 +5,14 @@ import SwiftUI
 struct PhotoInputView: View {
     @Binding var photo: Data?
     @Binding var loading: Bool
+    var showsPreview = true
     @State private var selected: PhotosPickerItem?
     @State private var showCamera = false
     @State private var issue: String?
 
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
-            if let photo, let preview = UIImage(data: photo) {
+            if showsPreview, let photo, let preview = UIImage(data: photo) {
                 Image(uiImage: preview)
                     .resizable()
                     .scaledToFit()

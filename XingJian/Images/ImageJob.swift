@@ -9,7 +9,7 @@ final class ImageJob {
     var message: String?
     var showSettings = false
 
-    func start(prompt: String, source: Data? = nil, size: String, kind: ImageFiles.Kind) {
+    func start(prompt: String, source: Data? = nil, markup: Data? = nil, size: String, kind: ImageFiles.Kind) {
         guard !running else { return }
         message = nil
         do {
@@ -21,7 +21,7 @@ final class ImageJob {
             Task {
                 defer { running = false }
                 do {
-                    let image = try await OpenAIImages().create(prompt: prompt, source: source, size: size, key: key)
+                    let image = try await OpenAIImages().create(prompt: prompt, source: source, markup: markup, size: size, key: key)
                     data = image
                     do {
                         try ImageFiles.store(image, kind: kind)

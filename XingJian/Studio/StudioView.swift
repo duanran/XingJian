@@ -45,6 +45,29 @@ struct StudioView: View {
             .accessibilityIdentifier("studio.mode")
 
             if !textOnly {
+                NavigationLink {
+                    CircleEditView(photo: photo)
+                } label: {
+                    HStack {
+                        Image(systemName: "pencil.tip.crop.circle")
+                        VStack(alignment: .leading, spacing: 4) {
+                            Text("圈一下就改").font(.headline)
+                            Text("圈头发、上衣或背景，改你选中的地方。")
+                                .font(.subheadline)
+                                .foregroundStyle(StarStyle.secondary)
+                        }
+                        Spacer()
+                        Image(systemName: "chevron.right")
+                            .font(.footnote.weight(.semibold))
+                    }
+                    .padding(14)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .background(.white, in: RoundedRectangle(cornerRadius: 14))
+                }
+                .buttonStyle(.plain)
+                .disabled(loadingPhoto)
+                .accessibilityIdentifier("studio.circleEdit")
+
                 PhotoInputView(photo: $photo, loading: $loadingPhoto)
 
                 Picker("改造主题", selection: $theme) {
