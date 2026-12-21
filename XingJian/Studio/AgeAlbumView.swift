@@ -155,7 +155,7 @@ struct AgeAlbumView: View {
             }
 
             if !missingAnchors.isEmpty || (targetAge != currentAge && preview?.age != targetAge) {
-                Text("生成时会将这张照片发给 OpenAI。")
+                Text("生成时会将这张照片发送至图像服务。")
                     .font(.footnote)
                     .foregroundStyle(StarStyle.secondary)
             }

@@ -12,7 +12,13 @@ struct OpenAIImages {
 
     func create(prompt: String, source: Data?, markup: Data? = nil, size: String, key: String) async throws -> Data {
         let request = try request(prompt: prompt, source: source, markup: markup, size: size, key: key)
-        let (data, response) = try await session.data(for: request)
+        let data: Data
+        let response: URLResponse
+        do {
+            (data, response) = try await session.data(for: request)
+        } catch let error as URLError {
+            throw ImageError.network(error.code)
+        }
         try Task.checkCancellation()
         guard let response = response as? HTTPURLResponse else { throw ImageError.invalidResponse }
         guard (200..<300).contains(response.statusCode) else { throw ImageError.http(response.statusCode) }
@@ -74,18 +80,23 @@ struct OpenAIImages {
     }
 
     enum ImageError: LocalizedError {
-        case missingKey, missingMarkupSource, invalidResponse, http(Int)
+        case missingKey, missingMarkupSource, invalidResponse, http(Int), network(URLError.Code)
 
         var errorDescription: String? {
             switch self {
-            case .missingKey: "请先在设置中录入 OpenAI 项目 API Key。"
+            case .missingKey: "请先在设置中录入项目 API Key。"
             case .missingMarkupSource: "上传圈选标注时需要先选择原图。"
             case .invalidResponse: "没有收到可打开的图片，请重试。"
-            case .http(401): "OpenAI 未接受这个 API Key，请检查设置。"
+            case .http(401): "图像服务未接受这个 API Key，请检查设置。"
             case .http(403): "当前项目或网络无法访问图像服务，请检查模型权限与网络。"
             case .http(429): "请求受到限制，请检查项目额度或稍后重试。"
             case .http(400): "图像服务未接受这次请求，请检查图片或修改提示词。"
-            case .http(let status): "OpenAI 图像请求失败（HTTP \(status)）。"
+            case .http(let status): "图像请求失败（HTTP \(status)）。"
+            case .network(.notConnectedToInternet): "设备未连接互联网，请检查网络后重试。"
+            case .network(.dataNotAllowed): "此 App 无法使用网络，请检查联网权限。"
+            case .network(.timedOut): "图像请求超时，请稍后重试。"
+            case .network(.cancelled): "图像请求已取消。"
+            case .network(let code): "无法连接图像服务（网络错误 \(code.rawValue)），请稍后重试。"
             }
         }
     }

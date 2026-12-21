@@ -105,7 +105,7 @@ struct CircleEditView: View {
                         if !text.isEmpty { option = nil }
                     }
                     .accessibilityIdentifier("circle.prompt")
-                Text("生成时会将原图和圈选标注发给 OpenAI。")
+                Text("生成时会将原图和圈选标注发送至图像服务。")
                     .font(.footnote)
                     .foregroundStyle(StarStyle.secondary)
                 Button("生成改造图", action: generate)

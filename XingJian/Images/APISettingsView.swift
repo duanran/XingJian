@@ -30,7 +30,7 @@ struct APISettingsView: View {
                         }
                     }
                 } footer: {
-                    Text("密钥保存在当前设备的钥匙串。生图使用你自己的 OpenAI API 项目并按该项目计费。")
+                    Text("密钥保存在当前设备的钥匙串。生图费用计入你自己的 API 项目。")
                 }
             }
             .dismissKeyboardOnOutsideTap(whileEditing: editingInput) { editingInput = false }

@@ -85,7 +85,7 @@ struct StudioView: View {
             .accessibilityIdentifier("studio.prompt")
 
             if !textOnly {
-                Text("请使用有权处理的照片。开始生成后，参考图会发送给 OpenAI 进行本次编辑。")
+                Text("请使用有权处理的照片。开始生成后，参考图会发送至图像服务进行本次编辑。")
                     .font(.footnote)
                     .foregroundStyle(StarStyle.secondary)
             }
