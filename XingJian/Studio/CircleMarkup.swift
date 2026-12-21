@@ -43,13 +43,6 @@ enum CircleMarkup {
             }
         }
     }
-
-    static func outputSize(for image: CGImage) -> String {
-        let ratio = min(max(Double(image.width) / Double(image.height), 1.0 / 3), 3)
-        let shortEdge = Int((64 / (max(ratio, 1 / ratio).squareRoot())).rounded(.up)) * 16
-        let longEdge = min(shortEdge * 3, Int((Double(shortEdge) * max(ratio, 1 / ratio) / 16).rounded()) * 16)
-        return ratio >= 1 ? "\(longEdge)x\(shortEdge)" : "\(shortEdge)x\(longEdge)"
-    }
 }
 
 struct CircleMarkupCanvas: View {

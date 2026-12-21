@@ -41,9 +41,17 @@ enum ImageFiles {
         return encoded as Data
     }
 
-    static func store(_ data: Data, kind: Kind) throws {
+    static func editOutputSize(for image: CGImage) -> String {
+        let ratio = min(max(Double(image.width) / Double(image.height), 1.0 / 3), 3)
+        let shortEdge = Int((64 / (max(ratio, 1 / ratio).squareRoot())).rounded(.up)) * 16
+        let longEdge = min(shortEdge * 3, Int((Double(shortEdge) * max(ratio, 1 / ratio) / 16).rounded()) * 16)
+        return ratio >= 1 ? "\(longEdge)x\(shortEdge)" : "\(shortEdge)x\(longEdge)"
+    }
+
+    static func store(_ data: Data, kind: Kind) throws -> URL {
         let url = try directory().appendingPathComponent("\(kind.rawValue)-\(UUID().uuidString).png")
         try data.write(to: url, options: [.atomic, .completeFileProtection])
+        return url
     }
 
     static func entries() throws -> [Entry] {

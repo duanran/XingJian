@@ -129,6 +129,6 @@ struct CircleEditView: View {
         粉色手绘线用来指出想编辑的区域或对象。\(preset.instruction(option: option, text: text))
         尽量保留与此要求无关的区域和原有构图。成图中去掉所有粉色标注线。
         """
-        job.start(prompt: prompt, source: photo, markup: markup, size: CircleMarkup.outputSize(for: raster), kind: .edited)
+        job.start(prompt: prompt, source: photo, markup: markup, size: ImageFiles.editOutputSize(for: raster), kind: .edited)
     }
 }

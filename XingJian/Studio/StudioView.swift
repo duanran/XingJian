@@ -47,28 +47,14 @@ struct StudioView: View {
             .accessibilityIdentifier("studio.mode")
 
             if !textOnly {
-                NavigationLink {
+                editEntry("圈一下就改", detail: "圈头发、上衣或背景，改你选中的地方。",
+                          icon: "pencil.tip.crop.circle", id: "studio.circleEdit") {
                     CircleEditView(photo: photo)
-                } label: {
-                    HStack {
-                        Image(systemName: "pencil.tip.crop.circle")
-                        VStack(alignment: .leading, spacing: 4) {
-                            Text("圈一下就改").font(.headline)
-                            Text("圈头发、上衣或背景，改你选中的地方。")
-                                .font(.subheadline)
-                                .foregroundStyle(StarStyle.secondary)
-                        }
-                        Spacer()
-                        Image(systemName: "chevron.right")
-                            .font(.footnote.weight(.semibold))
-                    }
-                    .padding(14)
-                    .frame(maxWidth: .infinity, alignment: .leading)
-                    .background(.white, in: RoundedRectangle(cornerRadius: 14))
                 }
-                .buttonStyle(.plain)
-                .disabled(loadingPhoto)
-                .accessibilityIdentifier("studio.circleEdit")
+                editEntry("年龄相册", detail: "从 13 岁到 80 岁，看看不同年龄的自己。",
+                          icon: "clock.arrow.circlepath", id: "studio.ageAlbum") {
+                    AgeAlbumView(photo: photo)
+                }
 
                 PhotoInputView(photo: $photo, loading: $loadingPhoto)
 
@@ -123,4 +109,33 @@ struct StudioView: View {
         }
         .disabled(job.running)
     }
+
+    private func editEntry<Destination: View>(
+        _ title: String, detail: String, icon: String, id: String,
+        @ViewBuilder destination: () -> Destination
+    ) -> some View {
+        NavigationLink(destination: destination) {
+            HStack {
+                Image(systemName: icon)
+                    .accessibilityHidden(true)
+                VStack(alignment: .leading, spacing: 4) {
+                    Text(title).font(.headline)
+                    Text(detail)
+                        .font(.subheadline)
+                        .foregroundStyle(StarStyle.secondary)
+                }
+                Spacer()
+                Image(systemName: "chevron.right")
+                    .font(.footnote.weight(.semibold))
+                    .accessibilityHidden(true)
+            }
+            .padding(14)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .background(.white, in: RoundedRectangle(cornerRadius: 14))
+        }
+        .buttonStyle(.plain)
+        .disabled(loadingPhoto)
+        .accessibilityIdentifier(id)
+    }
+
 }
