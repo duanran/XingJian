@@ -100,11 +100,12 @@ struct HistoricalReport {
 
     var portraitPrompt: String {
         """
-        绘制历史人物\(figure.name)（\(figure.alternateName)，\(figure.era)，\(figure.gender.title)）的竖版肖像插画。
-        主角必须是这位历史人物，参考广为人知的历史图像或时代背景。\(figure.setting)。
-        塔罗插画风格，对称细金线边框、月相和灰紫靛蓝暖金配色。将\(zodiac.name)的\(zodiac.element)意象作为角落装饰。
-        可选背景道具：\(personality.visualDetails.joined(separator: "、"))。可略去与史实时代冲突的道具。
-        人物居中，无文字、无牌名、无测试结果。画面呈现艺术化插画。
+        生成历史人物\(figure.name)（\(figure.alternateName)，\(figure.era)，\(figure.gender.title)）的竖版写实肖像，呈现博物馆历史复原摄影的质感。
+        人物身份、年代与服饰优先。根据已知的历史肖像表现可辨认的特征，史料不明处采用符合时代的合理演绎。\(figure.setting)。
+        人物采用自然的人体比例和五官，保留真实皮肤纹理、细碎发丝和衣料纤维。用柔和侧光塑造面部，色彩克制，背景层次分明。避免动漫式大眼、勾线和塑料质感。
+        将塔罗意象做成照片外缘极细的金线与小月相。\(zodiac.name)的\(zodiac.element)意象仅作为角落纹样，确保人物主体保持真人摄影质感。
+        可选背景道具：\(personality.visualDetails.joined(separator: "、"))。画面只选用符合时代的道具。
+        人物居中，采用半身构图。画面无文字、牌名或测试结果。
         """
     }
 }

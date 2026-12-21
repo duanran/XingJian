@@ -7,7 +7,7 @@ struct PortraitView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
             if let data = job.data {
-                Text("AI 历史人物插画")
+                Text("AI 写实历史人物肖像")
                     .font(.footnote)
                     .foregroundStyle(StarStyle.secondary)
                 GeneratedImageView(data: data)
