@@ -38,6 +38,7 @@
 		8B4C2E4221EF4C888178DD17 /* CircleMarkup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5986AB76FE24427D9DE2405C /* CircleMarkup.swift */; };
 		2DBEB3A88194495FB01C88AE /* CircleEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 870DF263E3F0425FB5993309 /* CircleEditView.swift */; };
 		8EC7A6E5E65148D4A56369C5 /* AgeAlbumTimeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4893AD0C66CC47FD8B6DDA38 /* AgeAlbumTimeline.swift */; };
+		4E999E871CE04AB2BEDDC111 /* AgeBlendPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 790A92B3EB3C4403A2B75F00 /* AgeBlendPreview.swift */; };
 		66445AD1E8914DEEB7212F9F /* AgeAlbumView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2DDCD48CFE9461884256573 /* AgeAlbumView.swift */; };
 		D0FEA22FEB290B0B825D066E /* StudioView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D90417933F8B1DFBE41BD11A /* StudioView.swift */; };
 		7C94C23D18AB4AEABA8491F1 /* OutsideKeyboardDismissal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 378490136C804A2686929BC1 /* OutsideKeyboardDismissal.swift */; };
@@ -81,6 +82,7 @@
 		5986AB76FE24427D9DE2405C /* CircleMarkup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircleMarkup.swift; sourceTree = "<group>"; };
 		870DF263E3F0425FB5993309 /* CircleEditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircleEditView.swift; sourceTree = "<group>"; };
 		4893AD0C66CC47FD8B6DDA38 /* AgeAlbumTimeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgeAlbumTimeline.swift; sourceTree = "<group>"; };
+		790A92B3EB3C4403A2B75F00 /* AgeBlendPreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgeBlendPreview.swift; sourceTree = "<group>"; };
 		E2DDCD48CFE9461884256573 /* AgeAlbumView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgeAlbumView.swift; sourceTree = "<group>"; };
 		D90417933F8B1DFBE41BD11A /* StudioView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioView.swift; sourceTree = "<group>"; };
 		DA1B82B3648FB7A3A0666D8A /* RelationshipQuestions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RelationshipQuestions.swift; sourceTree = "<group>"; };
@@ -105,6 +107,7 @@
 				5986AB76FE24427D9DE2405C /* CircleMarkup.swift */,
 				870DF263E3F0425FB5993309 /* CircleEditView.swift */,
 				4893AD0C66CC47FD8B6DDA38 /* AgeAlbumTimeline.swift */,
+				790A92B3EB3C4403A2B75F00 /* AgeBlendPreview.swift */,
 				E2DDCD48CFE9461884256573 /* AgeAlbumView.swift */,
 				D90417933F8B1DFBE41BD11A /* StudioView.swift */,
 			);
@@ -293,6 +296,7 @@
 				8B4C2E4221EF4C888178DD17 /* CircleMarkup.swift in Sources */,
 				2DBEB3A88194495FB01C88AE /* CircleEditView.swift in Sources */,
 				8EC7A6E5E65148D4A56369C5 /* AgeAlbumTimeline.swift in Sources */,
+				4E999E871CE04AB2BEDDC111 /* AgeBlendPreview.swift in Sources */,
 				66445AD1E8914DEEB7212F9F /* AgeAlbumView.swift in Sources */,
 				D0FEA22FEB290B0B825D066E /* StudioView.swift in Sources */,
 				3A93CBB83D68F756C03563AE /* XingJianApp.swift in Sources */,

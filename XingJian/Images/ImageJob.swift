@@ -13,7 +13,24 @@ final class ImageJob {
         prompt: String, source: Data? = nil, markup: Data? = nil, size: String,
         kind: ImageFiles.Kind, onResult: ((Data, URL?) -> Void)? = nil
     ) {
-        guard !running else { return }
+        run(prompts: [prompt], source: source, markup: markup, size: size, saveAs: kind) { _, image, file in
+            onResult?(image, file)
+        }
+    }
+
+    func prepareEdits(
+        prompts: [String], source: Data, size: String, onResult: @escaping (Int, Data) -> Void
+    ) {
+        run(prompts: prompts, source: source, markup: nil, size: size, saveAs: nil) { index, image, _ in
+            onResult(index, image)
+        }
+    }
+
+    private func run(
+        prompts: [String], source: Data?, markup: Data?, size: String, saveAs kind: ImageFiles.Kind?,
+        onResult: @escaping (Int, Data, URL?) -> Void
+    ) {
+        guard !running, !prompts.isEmpty else { return }
         message = nil
         do {
             guard let key = try APIKeyStore.load() else {
@@ -24,16 +41,20 @@ final class ImageJob {
             Task {
                 defer { running = false }
                 do {
-                    let image = try await OpenAIImages().create(prompt: prompt, source: source, markup: markup, size: size, key: key)
-                    data = image
-                    let file: URL?
-                    do {
-                        file = try ImageFiles.store(image, kind: kind)
-                    } catch {
-                        file = nil
-                        message = "图片已生成，写入本地历史失败。你仍可保存到相册。"
+                    let images = OpenAIImages()
+                    for (index, prompt) in prompts.enumerated() {
+                        let image = try await images.create(prompt: prompt, source: source, markup: markup, size: size, key: key)
+                        var file: URL?
+                        if let kind {
+                            data = image
+                            do {
+                                file = try ImageFiles.store(image, kind: kind)
+                            } catch {
+                                message = "图片已生成，写入本地历史失败。你仍可保存到相册。"
+                            }
+                        }
+                        onResult(index, image, file)
                     }
-                    onResult?(image, file)
                 } catch {
                     message = error.localizedDescription
                 }

@@ -13,6 +13,10 @@ enum AgeAlbumTimeline {
         return base + Int(((progress - midpoint) * 2 * Double(oldest - base)).rounded())
     }
 
+    static func previewOpacity(at position: Double) -> Double {
+        min(abs(position - midpoint) / midpoint, 1)
+    }
+
     static func prompt(currentAge: Int, targetAge: Int) -> String {
         """
         编辑参考照片，将主要人物从约 \(currentAge) 岁自然地呈现为约 \(targetAge) 岁。
